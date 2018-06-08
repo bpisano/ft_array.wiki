@@ -9,6 +9,7 @@ Append **value** at the end of **array**. If **value** is NULL, nothing is added
 ### Return
 Return 1 if the data have been added properly. Else 0.
 
+------
 ```c
 int
 ar_append_values(t_array *array, size_t n, ...);
